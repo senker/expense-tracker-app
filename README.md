@@ -1,2 +1,2 @@
 # expense-tracker-app
-A cross-platform expense tracker built with Flutter and Dart, featuring expense categorization, state management, and persistent local storage.
+A cross-platform expense tracker built with Flutter and Dart that allows users to log, categorize, and visualize expenses. The project focuses on clean UI design, state management, and local data persistence.
